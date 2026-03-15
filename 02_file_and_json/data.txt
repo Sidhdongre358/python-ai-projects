@@ -1,0 +1,3 @@
+Hello, Rahul!
+This is Python file handling.
+New line added!
